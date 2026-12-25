@@ -1,0 +1,3 @@
+-keepclassmembers class * extends androidx.room.RoomDatabase { *; }
+-keep class kotlinx.serialization.** { *; }
+-keepattributes *Annotation*, Signature, InnerClasses, EnclosingMethod
